@@ -1,0 +1,75 @@
+[
+    {
+        "id": 1,
+        "question": "Cine a scris Harap Alb?",
+        "ground_truth": "Ion Creangă",
+        "context_files": ["creanga_harap_alb.txt"]
+    },
+    {
+        "id": 2,
+        "question": "Cum se numește protagonistul din Amintiri din copilărie?",
+        "ground_truth": "Nică",
+        "context_files": ["creanga_amintiri.txt"]
+    },
+    {
+        "id": 3,
+        "question": "Care sunt numele celor doi frați din Harap Alb?",
+        "ground_truth": "Verde Împărat și Craiul",
+        "context_files": ["creanga_harap_alb.txt"]
+    },
+    {
+        "id": 4,
+        "question": "Ce personaj din O scrisoare pierdută este bănuit că ar fi autorul scrisorii?",
+        "ground_truth": "Fănică Tipătescu",
+        "context_files": ["caragiale_scrisoare.txt"]
+    },
+    {
+        "id": 5,
+        "question": "Cine a scris O scrisoare pierduta?",
+        "ground_truth": "I.L. Caragiale",
+        "context_files": ["caragiale_scrisoare.txt"]
+    },
+    {
+        "id": 6,
+        "question": "La câte probe este supus Harap Alb de către Spân?",
+        "ground_truth": "la 3 probe ",
+        "context_files": ["creanga_harap_alb.txt"]
+    },
+    {
+        "id": 7,
+        "question": "Cine este Ghiță Pristanda?",
+        "ground_truth": "Polițai.",
+        "context_files": ["creanga_harap_alb.txt"]
+    },
+    {
+        "id": 8,
+        "question": "Câți copii avea Craiul?",
+        "ground_truth": "Craiul avea 3 feciori",
+        "context_files": ["creanga_harap_alb.txt"]
+    },
+    {
+        "id": 9,
+        "question": "De ce personaje este însoțit Harap alb în drumul lui?",
+        "ground_truth": "Cele 5 ajutoare ale lui Harap Alb sunt: Gerilă, Setilă, Ochilă, Flămânzilă și Păsări-Lăți-Lungilă",
+        "context_files": ["creanga_harap_alb.txt"]
+    },
+    {
+        "id": 10,
+        "question": "În ce sat se petrece acțiunea în povestea Amintiri din copilărie?",
+        "ground_truth": "În Humulești.",
+        "context_files": ["creanga_amintiri.txt"]
+    },
+    {
+        "id": 11,
+        "question": "Cine a scris Amintiri din copilărie?",
+        "ground_truth": "Ion Creangă",
+        "context_files": ["creanga_amintiri.txt"]
+    },
+    {
+        "id": 12,
+        "question": "Cine este Nae Cațavencu?",
+        "ground_truth": "Nae Cațavencu este un avocat, director-proprietar al ziarului Răcnetul Carpaţilor, prezident-fundator al Societăţii enciclopedice-cooperative Aurora economică română.",
+        "context_files": ["caragiale_scrisoare.txt"]
+    }
+
+]

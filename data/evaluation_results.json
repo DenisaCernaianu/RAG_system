@@ -1,0 +1,137 @@
+{
+    "overall_extraction_avg": 0.8604,
+    "results": [
+        {
+            "id": 1,
+            "question": "Cine a scris Harap Alb?",
+            "ground_truth": "Ion Creangă",
+            "llm_response": "Ion Creangă.\nSursă: creanga_harap_alb.txt",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 1.0
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.9975)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.9921)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.9889)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.9884)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.9881)"
+        },
+        {
+            "id": 2,
+            "question": "Cum se numește protagonistul din Amintiri din copilărie?",
+            "ground_truth": "Nică",
+            "llm_response": "Protagonistul din \"Amintiri din copilărie\" este Nică.\nSursă: creanga_amintiri.txt",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 1.0
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: creanga_amintiri.txt (Scor Reranker: 0.5601)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.5317)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.3894)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.3884)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.2873)"
+        },
+        {
+            "id": 3,
+            "question": "Care sunt numele celor doi frați din Harap Alb?",
+            "ground_truth": "Verde Împărat și Craiul",
+            "llm_response": "Cei doi frați sunt craiul și Verde-împărat.\nSursă: creanga_harap_alb.txt",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 1.0
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.9000)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.6901)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.0949)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.0725)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.0702)"
+        },
+        {
+            "id": 4,
+            "question": "Ce personaj din O scrisoare pierdută este bănuit că ar fi autorul scrisorii?",
+            "ground_truth": "Fănică Tipătescu",
+            "llm_response": "Personajul bănuit că ar fi autorul scrisorii este Tipătescu. Sursă: [Opera scrisă de I.L. Caragiale.]",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 0.5
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.2984)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.2105)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.1775)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.1637)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.1489)"
+        },
+        {
+            "id": 5,
+            "question": "Cine a scris O scrisoare pierduta?",
+            "ground_truth": "I.L. Caragiale",
+            "llm_response": "I.L. Caragiale. Sursă: CONTEXT",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 1.0
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.9952)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.9904)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.9877)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.9698)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.9596)"
+        },
+        {
+            "id": 6,
+            "question": "La câte probe este supus Harap Alb de către Spân?",
+            "ground_truth": "la 3 probe ",
+            "llm_response": "Pe baza contextului, Harap Alb este supus la două probe de către Spân:\n1.  Să aducă sălăţi din Grădina Ursului. (Sursă: creanga_harap_alb.txt)\n2.  Să aducă pielea și capul cerbului. (Sursă: creanga_harap_alb.txt)",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 1.0
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.5673)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.5570)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.5414)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.4797)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.4579)"
+        },
+        {
+            "id": 7,
+            "question": "Cine este Ghiță Pristanda?",
+            "ground_truth": "Polițai.",
+            "llm_response": "Ghiță Pristanda este un polițai, personaj în opera scrisă de I.L. Caragiale. Sursă: [caragiale_scrisoare.txt]",
+            "metrics": {
+                "source_retrieved": false,
+                "extraction_score": 1.0
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.8848)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.7351)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.6059)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.4979)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.0467)"
+        },
+        {
+            "id": 8,
+            "question": "Câți copii avea Craiul?",
+            "ground_truth": "Craiul avea 3 feciori",
+            "llm_response": "Craiul avea trei feciori.\nSursă: creanga_harap_alb.txt",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 1.0
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.6710)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.0071)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.0039)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.0030)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.0029)"
+        },
+        {
+            "id": 9,
+            "question": "De ce personaje este însoțit Harap alb în drumul lui?",
+            "ground_truth": "Cele 5 ajutoare ale lui Harap Alb sunt: Gerilă, Setilă, Ochilă, Flămânzilă și Păsări-Lăți-Lungilă",
+            "llm_response": "Harap-Alb este însoțit de Gerilă și Flămânzilă.",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 0.3636
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.8036)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.7210)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.5004)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.5003)\nSursa: creanga_harap_alb.txt (Scor Reranker: 0.4965)"
+        },
+        {
+            "id": 10,
+            "question": "În ce sat se petrece acțiunea în povestea Amintiri din copilărie?",
+            "ground_truth": "În Humulești.",
+            "llm_response": "Acțiunea din povestea Amintiri din copilărie se petrece în satul Humulești. Sursă: creanga_amintiri.txt",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 1.0
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: creanga_amintiri.txt (Scor Reranker: 0.7489)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.5255)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.2811)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.2462)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.1401)"
+        },
+        {
+            "id": 11,
+            "question": "Cine a scris Amintiri din copilărie?",
+            "ground_truth": "Ion Creangă",
+            "llm_response": "Ion Creangă a scris Amintiri din copilărie.\nSursă: creanga_amintiri.txt",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 1.0
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: creanga_amintiri.txt (Scor Reranker: 0.9982)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.9982)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.9976)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.9974)\nSursa: creanga_amintiri.txt (Scor Reranker: 0.9962)"
+        },
+        {
+            "id": 12,
+            "question": "Cine este Nae Cațavencu?",
+            "ground_truth": "Nae Cațavencu este un avocat, director-proprietar al ziarului Răcnetul Carpaţilor, prezident-fundator al Societăţii enciclopedice-cooperative Aurora economică română.",
+            "llm_response": "Nae Cațavencu este director-proprietar al ziarului « Răcnetul Carpaţilor » și un personaj din opera \"O scrisoare pierdută\" de I.L. Caragiale.\n\nSursă: caragiale_scrisoare.txt",
+            "metrics": {
+                "source_retrieved": true,
+                "extraction_score": 0.4615
+            },
+            "retrieved_context_log": " (Top 5 Fragmente Rerankate) ---\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.9636)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.9543)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.1301)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.1256)\nSursa: caragiale_scrisoare.txt (Scor Reranker: 0.0785)"
+        }
+    ]
+}
